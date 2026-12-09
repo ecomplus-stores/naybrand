@@ -65,6 +65,13 @@
           "end": "",
           "img": "/img/uploads/segredo-tropical.jpg",
           "link": "segredo-tropical"
+        },
+        {
+          "start": "",
+          "end": "",
+          "mobile_img": "",
+          "link": "alfaiataria",
+          "img": "/img/uploads/alfaitaria.jpeg"
         }
       ]
     },
