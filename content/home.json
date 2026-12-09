@@ -28,13 +28,20 @@
         {
           "start": "",
           "end": "",
-          "img": "/img/uploads/vera-o-.jpeg"
+          "mobile_img": "",
+          "link": "alfaiataria",
+          "img": "/img/uploads/alfaitaria.jpeg"
         },
         {
           "start": "",
           "end": "",
           "img": "/img/uploads/resort.jpeg",
           "link": "resort"
+        },
+        {
+          "start": "",
+          "end": "",
+          "img": "/img/uploads/vera-o-.jpeg"
         },
         {
           "start": "",
@@ -65,13 +72,6 @@
           "end": "",
           "img": "/img/uploads/segredo-tropical.jpg",
           "link": "segredo-tropical"
-        },
-        {
-          "start": "",
-          "end": "",
-          "mobile_img": "",
-          "link": "alfaiataria",
-          "img": "/img/uploads/alfaitaria.jpeg"
         }
       ]
     },
