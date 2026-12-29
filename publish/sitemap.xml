@@ -1424,12 +1424,6 @@
     </url>
   
     <url>
-      <loc>https://naybrand.netlify.app/pages/contato</loc>
-      <changefreq>monthly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
       <loc>https://naybrand.netlify.app/pages/entrega</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
@@ -1472,6 +1466,12 @@
     </url>
   
     <url>
+      <loc>https://naybrand.netlify.app/pages/contato</loc>
+      <changefreq>monthly</changefreq>
+      <priority>0.7</priority>
+    </url>
+  
+    <url>
       <loc>https://naybrand.netlify.app/posts/conheca-nossas-redes-sociais</loc>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
@@ -1508,13 +1508,13 @@
     </url>
   
     <url>
-      <loc>https://naybrand.netlify.app/app/index</loc>
+      <loc>https://naybrand.netlify.app/admin/index</loc>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
     </url>
   
     <url>
-      <loc>https://naybrand.netlify.app/admin/index</loc>
+      <loc>https://naybrand.netlify.app/app/index</loc>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
     </url>
